@@ -499,5 +499,25 @@ AI Generated</description>
     <pubDate>Mon, 30 Nov 2026 16:29:52 +0000</pubDate>
     <itunes:duration>1133</itunes:duration>
   </item>
+  <item>
+    <title>The Storybook Club: The Paper Bag Princess</title>
+    <description>Maya and Leo act out Robert Munsch's The Paper Bag Princess, the story of a clever princess in a paper bag who outsmarts a dragon, and learn that being smart and brave matters more than looking fancy.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-79ca048b-70fe-4938-8c22-58d0bac0b2a6.mp3" length="9089022" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-79ca048b-70fe-4938-8c22-58d0bac0b2a6</guid>
+    <pubDate>Tue, 01 Dec 2026 16:28:14 +0000</pubDate>
+    <itunes:duration>1133</itunes:duration>
+  </item>
+  <item>
+    <title>Time Machine Squad: The City in the Clouds</title>
+    <description>Maya and Leo travel to the Andes to explore Machu Picchu, the Inca city in the clouds, and discover how its builders fit giant stones together without mortar.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-2037b018-e470-43cb-ba3e-c4fcea35ddee.mp3" length="9737598" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-2037b018-e470-43cb-ba3e-c4fcea35ddee</guid>
+    <pubDate>Wed, 02 Dec 2026 16:43:14 +0000</pubDate>
+    <itunes:duration>1214</itunes:duration>
+  </item>
 </channel>
 </rss>
