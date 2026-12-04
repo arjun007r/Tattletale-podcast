@@ -519,5 +519,25 @@ AI Generated</description>
     <pubDate>Wed, 02 Dec 2026 16:43:14 +0000</pubDate>
     <itunes:duration>1214</itunes:duration>
   </item>
+  <item>
+    <title>The Storybook Club: After the Fall</title>
+    <description>Maya and Leo act out Dan Santat's After the Fall, the story of how Humpty Dumpty got back up again, and learn that falling down is not the end of the story.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-9df9362e-eebe-4b2d-b9c6-12229bdf4615.mp3" length="8939454" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-9df9362e-eebe-4b2d-b9c6-12229bdf4615</guid>
+    <pubDate>Thu, 03 Dec 2026 16:57:03 +0000</pubDate>
+    <itunes:duration>1115</itunes:duration>
+  </item>
+  <item>
+    <title>The Why Club: Why Do Rainbows Appear?</title>
+    <description>Why do rainbows appear, and where do the colors come from? Maya and Leo chase sunlight through raindrops to find out how a rainbow is made.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-4b05de7e-35d1-4ac2-99db-a37413f643b4.mp3" length="8128254" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-4b05de7e-35d1-4ac2-99db-a37413f643b4</guid>
+    <pubDate>Fri, 04 Dec 2026 16:29:29 +0000</pubDate>
+    <itunes:duration>1013</itunes:duration>
+  </item>
 </channel>
 </rss>
