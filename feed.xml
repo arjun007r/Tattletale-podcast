@@ -639,5 +639,35 @@ AI Generated</description>
     <pubDate>Tue, 22 Dec 2026 16:18:13 +0000</pubDate>
     <itunes:duration>1088</itunes:duration>
   </item>
+  <item>
+    <title>The Why Club: Why Do Snowflakes Have Six Sides?</title>
+    <description>Maya and Leo discover why ice crystals grow with six-fold symmetry, how temperature and humidity shape each snowflake, and meet Snowflake Bentley.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-56c34245-1f95-40e9-9265-4ab755bf4865.mp3" length="14552996" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-56c34245-1f95-40e9-9265-4ab755bf4865</guid>
+    <pubDate>Wed, 23 Dec 2026 16:16:45 +0000</pubDate>
+    <itunes:duration>1211</itunes:duration>
+  </item>
+  <item>
+    <title>The Storybook Club: How the Grinch Stole Christmas</title>
+    <description>Maya and Leo act out Dr. Seuss&apos;s How the Grinch Stole Christmas and discover that people and kindness matter more than presents.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-a57b43f2-6da3-495a-90c0-58e0e7c86067.mp3" length="15889892" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-a57b43f2-6da3-495a-90c0-58e0e7c86067</guid>
+    <pubDate>Thu, 24 Dec 2026 16:16:45 +0000</pubDate>
+    <itunes:duration>991</itunes:duration>
+  </item>
+  <item>
+    <title>Animal Agents: The Ghost of the Mountains</title>
+    <description>Animal Agents briefing on the snow leopard: camouflage, snowshoe paws, a balance-and-scarf tail, and why this quiet mountain cat cannot roar.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-c7cb9a84-d952-4c0f-bfc6-0b9aae31cc39.mp3" length="16016900" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-c7cb9a84-d952-4c0f-bfc6-0b9aae31cc39</guid>
+    <pubDate>Fri, 25 Dec 2026 16:16:51 +0000</pubDate>
+    <itunes:duration>1333</itunes:duration>
+  </item>
 </channel>
 </rss>
