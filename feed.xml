@@ -669,5 +669,15 @@ AI Generated</description>
     <pubDate>Fri, 25 Dec 2026 16:16:51 +0000</pubDate>
     <itunes:duration>1333</itunes:duration>
   </item>
+  <item>
+    <title>Time Machine Squad: The Ship That Sailed Around the World</title>
+    <description>Maya and Leo join the Magellan-Elcano expedition, the first recorded voyage around the world, and solve the mystery of the missing day.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-801892ae-9ad1-41f3-8799-b8f2711415ec.mp3" length="15316484" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-801892ae-9ad1-41f3-8799-b8f2711415ec</guid>
+    <pubDate>Mon, 28 Dec 2026 16:18:31 +0000</pubDate>
+    <itunes:duration>1274</itunes:duration>
+  </item>
 </channel>
 </rss>
