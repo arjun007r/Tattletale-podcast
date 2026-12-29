@@ -679,5 +679,15 @@ AI Generated</description>
     <pubDate>Mon, 28 Dec 2026 16:18:31 +0000</pubDate>
     <itunes:duration>1274</itunes:duration>
   </item>
+  <item>
+    <title>The Storybook Club: A Bad Case of Stripes</title>
+    <description>Maya and Leo act out David Shannon&apos;s A Bad Case of Stripes and learn not to hide the things you love just to fit in.
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-55c20e25-f041-4229-8b95-88ec419cf1ef.mp3" length="15891908" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-55c20e25-f041-4229-8b95-88ec419cf1ef</guid>
+    <pubDate>Tue, 29 Dec 2026 16:17:53 +0000</pubDate>
+    <itunes:duration>1133</itunes:duration>
+  </item>
 </channel>
 </rss>
