@@ -689,5 +689,15 @@ AI Generated</description>
     <pubDate>Tue, 29 Dec 2026 16:17:53 +0000</pubDate>
     <itunes:duration>1133</itunes:duration>
   </item>
+  <item>
+    <title>The Why Club: Why Does Ice Float?</title>
+    <description>Maya and Leo discover why ice bobs on top of water, from hydrogen-bond hand holds to frozen lakes that protect fish all winter
+
+AI Generated</description>
+    <enclosure url="https://muse.ai/podcasts/media/718704201326893/8892a999-ca32-4903-9e5d-60b846f3a2a5/ep-d0faf1c4-6f7d-4f8d-a7c5-1d64be22bebc.mp3" length="15287396" type="audio/mpeg"/>
+    <guid isPermaLink="false">ep-d0faf1c4-6f7d-4f8d-a7c5-1d64be22bebc</guid>
+    <pubDate>Wed, 30 Dec 2026 16:19:42 +0000</pubDate>
+    <itunes:duration>1272</itunes:duration>
+  </item>
 </channel>
 </rss>
